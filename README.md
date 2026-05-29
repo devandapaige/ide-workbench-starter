@@ -23,10 +23,8 @@ A **learning example** folder for using VS Code or [Cursor](https://cursor.com) 
 
 ## Learn more
 
-- Video: *Put your workbench on GitHub* (YouTube — link in blog when live)
-- [From Files to Playbook](https://www.pythonessprogrammer.com/blog/from-files-to-playbook)
-- [Your IDE Is a Workbench](https://www.pythonessprogrammer.com/blog/your-ide-is-workbench)
-- [VS Code / Cursor resource guide](https://www.pythonessprogrammer.com/resources/vscode-cursor-guide)
+- [Your IDE Is a Workbench](https://www.pythonessprogrammer.com/blog/your-ide-is-workbench) — install, open a folder, and your first grounded chat with in-editor AI
+- Capstone blog and video (*Put your workbench on GitHub*) — links when published on [pythonessprogrammer.com](https://www.pythonessprogrammer.com)
 
 ## Verify Cursor rules
 
