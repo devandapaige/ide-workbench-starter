@@ -1,4 +1,4 @@
-last updated: 2026-05-29
+last updated: 2026-05-29 (example refresh)
 
 # Communication rhythms — Alex Rivera (example)
 
