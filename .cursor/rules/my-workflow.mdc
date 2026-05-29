@@ -1,0 +1,15 @@
+---
+description: Example workflow rules for the ide-workbench-starter learning repo
+globs:
+alwaysApply: true
+---
+
+# How I work (example)
+
+- File naming: YYYY-MM-DD-topic-short-context.md for dated files
+- Tone: plain, direct, no jargon. Short sentences.
+- Communication cadence is in my-rhythms.md — check it before drafting emails or reminders
+- Templates live in /templates — use as starting points, not replacements for my voice
+- When I ask for a draft: give me the draft. No preamble.
+- Do not rename or delete existing files without asking first
+- Do not add emoji unless I ask for it
